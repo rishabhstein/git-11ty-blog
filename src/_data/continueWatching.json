@@ -1,6 +1,12 @@
 {
   "items": [
     {
+      "title": "Captain America: Brave New World",
+      "year": 2025,
+      "percent": 33,
+      "cover": "/assets/images/watching/10.webp"
+    },
+    {
       "title": "Friends",
       "year": 1998,
       "episode": "S05E09",
