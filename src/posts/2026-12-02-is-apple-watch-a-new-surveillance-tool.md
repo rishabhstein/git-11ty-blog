@@ -16,3 +16,6 @@ Now Apple came up with a new idea—always listening smartwatches. This is troub
 I feel a bit pissed off that technology is getting out of our hands. I think big-corp has nothing useful to develop, so every new advancement has something to do with gathering data.  I am fine with public data, but when I am around my loved ones I behave carelessly most of the time. So  I don't want to be recorded in that environment. 
 
 I guess I will start walking away from all these gadget lovers.
+
+#### Updates:
+- I am glad to see a discussion emerged related to this on [Lemmy.world](https://lemmy.world/post/55159251).
