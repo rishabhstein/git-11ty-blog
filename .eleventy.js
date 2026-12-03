@@ -2,8 +2,14 @@ const fs = require("fs");
 const path = require("path");
 const MarkdownIt = require("markdown-it");
 
+// Posts store UTC timestamps; CI builds in UTC, but the site shows Brussels days.
+process.env.TZ = "Europe/Brussels";
+
 module.exports = async function(eleventyConfig) {
-  const sortNewestFirst = (items) => [...items].sort((a, b) => b.date - a.date);
+  // Ties (older posts only have a day) go by path, so that every list agrees.
+  const oldestFirst = (a, b) =>
+    a.date - b.date || (a.inputPath < b.inputPath ? -1 : a.inputPath > b.inputPath ? 1 : 0);
+  const sortNewestFirst = (items) => [...items].sort((a, b) => oldestFirst(b, a));
   const uniqueYearsDescending = (items) =>
     [...new Set(items.map((item) => item.date.getFullYear()))].sort((a, b) => b - a);
   const takeItems = (items, count) => (Array.isArray(items) ? items.slice(0, count) : []);
@@ -56,7 +62,7 @@ module.exports = async function(eleventyConfig) {
       .getFilteredByTag(tag)
       .filter(predicate)
       .slice()
-      .sort((a, b) => a.date - b.date);
+      .sort(oldestFirst);
   }
 
   function escapeHtml(value) {
@@ -941,6 +947,12 @@ ${plots}
     return DateTime.fromJSDate(new Date(dateObj)).toISODate();
   });
 
+  // Full timestamp, or just the day for older posts that have no time
+  eleventyConfig.addFilter("isoDateTime", function(dateObj) {
+    const iso = new Date(dateObj).toISOString();
+    return iso.endsWith("T00:00:00.000Z") ? iso.slice(0, 10) : iso.replace(".000Z", "Z");
+  });
+
   eleventyConfig.addFilter("formatWorkoutDuration", function(value) {
     if (!value) return "";
     const parts = String(value).split(":");
@@ -1202,7 +1214,7 @@ ${plots}
       ...collectionApi.getFilteredByTag("snap"),
       ...collectionApi.getFilteredByTag("books"),
       ...collectionApi.getFilteredByTag("movies"),
-    ].sort((a, b) => a.date - b.date); // Sort descending by date
+    ].sort(oldestFirst);
   });
   const feedMetadata = {
     language: "en",
