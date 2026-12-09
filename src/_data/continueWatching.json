@@ -2,8 +2,8 @@
   "items": [
     {
       "title": "Friends",
-      "year": 1999,
-      "episode": "S05E23",
+      "year": null,
+      "episode": "S05E24",
       "percent": 22,
       "cover": "/assets/images/watching/385.webp"
     },
