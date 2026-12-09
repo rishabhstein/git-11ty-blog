@@ -1,11 +1,24 @@
 {
   "items": [
     {
+      "title": "The Shepherd",
+      "year": 2023,
+      "percent": 18,
+      "cover": "/assets/images/watching/5765.webp"
+    },
+    {
       "title": "Friends",
       "year": 1999,
-      "episode": "S06E02",
-      "percent": 23,
+      "episode": "S06E05",
+      "percent": 24,
       "cover": "/assets/images/watching/385.webp"
+    },
+    {
+      "title": "Barbarians",
+      "year": 2020,
+      "episode": "S01E06",
+      "percent": 85,
+      "cover": "/assets/images/watching/2760.webp"
     },
     {
       "title": "Outlander",
@@ -20,13 +33,6 @@
       "episode": "S01E03",
       "percent": 20,
       "cover": "/assets/images/watching/5487.webp"
-    },
-    {
-      "title": "Barbarians",
-      "year": 2020,
-      "episode": "S01E06",
-      "percent": 85,
-      "cover": "/assets/images/watching/2760.webp"
     }
   ]
 }
