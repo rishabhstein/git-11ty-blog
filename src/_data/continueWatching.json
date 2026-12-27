@@ -1,18 +1,18 @@
 {
   "items": [
     {
-      "title": "Baby Looney Tunes",
-      "year": 2002,
-      "episode": "S01E01",
-      "percent": 0,
-      "cover": "/assets/images/watching/4643.webp"
-    },
-    {
       "title": "The Tom and Jerry Show",
       "year": 2014,
       "episode": "S01E03",
       "percent": 4,
       "cover": "/assets/images/watching/4367.webp"
+    },
+    {
+      "title": "Baby Looney Tunes",
+      "year": 2002,
+      "episode": "S01E01",
+      "percent": 0,
+      "cover": "/assets/images/watching/4643.webp"
     },
     {
       "title": "Barbarians",
