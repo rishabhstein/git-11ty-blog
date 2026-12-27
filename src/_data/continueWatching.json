@@ -3,15 +3,8 @@
     {
       "title": "Dune: Part One",
       "year": 2021,
-      "percent": 38,
+      "percent": 41,
       "cover": "/assets/images/watching/5756.webp"
-    },
-    {
-      "title": "The Tom and Jerry Show",
-      "year": 2014,
-      "episode": "S01E03",
-      "percent": 4,
-      "cover": "/assets/images/watching/4367.webp"
     },
     {
       "title": "Baby Looney Tunes",
@@ -19,6 +12,13 @@
       "episode": "S01E01",
       "percent": 0,
       "cover": "/assets/images/watching/4643.webp"
+    },
+    {
+      "title": "The Tom and Jerry Show",
+      "year": 2014,
+      "episode": "S01E03",
+      "percent": 4,
+      "cover": "/assets/images/watching/4367.webp"
     },
     {
       "title": "Barbarians",
