@@ -30,13 +30,24 @@ eleventyExcludeFromCollections: true
       </h5>
       <div class="book-section-grid">
         {% for book in month.items %}
+          {% set hasReviewText = book.templateContent | default("") | striptags | trim %}
           <div class="book-entry-grid">
+            {% if hasReviewText %}
             <a href="{{ book.url }}" class="book-cover">
-              <img src="{{ book.data.cover | assetUrl }}" alt="{{ book.title }}">
+              <img src="{{ book.data.cover | assetUrl }}" alt="{{ book.data.title }}">
               <div class="star-rating">
                 {% for i in range(book.data.rating) %}⭐{% endfor %}
               </div>
             </a>
+            {% else %}
+            {# No review text yet: keep the cover on the shelf but don't link it. #}
+            <div class="book-cover">
+              <img src="{{ book.data.cover | assetUrl }}" alt="{{ book.data.title }}">
+              <div class="star-rating">
+                {% for i in range(book.data.rating) %}⭐{% endfor %}
+              </div>
+            </div>
+            {% endif %}
           </div>
         {% endfor %}
       </div>

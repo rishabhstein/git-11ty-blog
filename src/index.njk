@@ -57,13 +57,24 @@ layout: 'base.njk'
       <div class="book-section-grid">
         {% for movie in collections.movieArchive %}
           {% if loop.index <= 10 %}
+          {% set hasReviewText = movie.templateContent | default("") | striptags | trim %}
           <div class="book-entry-grid">
+            {% if hasReviewText %}
             <a href="{{ movie.url }}" class="book-cover" title="{{ movie.data.title }}">
               <img src="{{ movie.data.cover | assetUrl }}" alt="{{ movie.data.title }}" loading="lazy">
               <div class="star-rating">
                 {% for i in range(movie.data.rating) %}⭐{% endfor %}
               </div>
             </a>
+            {% else %}
+            {# No review text yet: keep the cover on the shelf but don't link it. #}
+            <div class="book-cover" title="{{ movie.data.title }}">
+              <img src="{{ movie.data.cover | assetUrl }}" alt="{{ movie.data.title }}" loading="lazy">
+              <div class="star-rating">
+                {% for i in range(movie.data.rating) %}⭐{% endfor %}
+              </div>
+            </div>
+            {% endif %}
           </div>
           {% endif %}
         {% endfor %}
@@ -76,13 +87,24 @@ layout: 'base.njk'
       <div class="book-section-grid">
         {% for book in collections.bookArchive %}
           {% if loop.index <= 10 %}
+          {% set hasReviewText = book.templateContent | default("") | striptags | trim %}
           <div class="book-entry-grid">
+            {% if hasReviewText %}
             <a href="{{ book.url }}" class="book-cover" title="{{ book.data.title }}">
               <img src="{{ book.data.cover | assetUrl }}" alt="{{ book.data.title }}" loading="lazy">
               <div class="star-rating">
                 {% for i in range(book.data.rating) %}⭐{% endfor %}
               </div>
             </a>
+            {% else %}
+            {# No review text yet: keep the cover on the shelf but don't link it. #}
+            <div class="book-cover" title="{{ book.data.title }}">
+              <img src="{{ book.data.cover | assetUrl }}" alt="{{ book.data.title }}" loading="lazy">
+              <div class="star-rating">
+                {% for i in range(book.data.rating) %}⭐{% endfor %}
+              </div>
+            </div>
+            {% endif %}
           </div>
           {% endif %}
         {% endfor %}
