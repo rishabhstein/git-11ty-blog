@@ -28,15 +28,27 @@ eleventyExcludeFromCollections: true
         {{ month.monthName }}
         <span class="archive-month-count">{{ month.items.length }} {% if month.items.length == 1 %}film{% else %}films{% endif %}</span>
       </h5>
-      <div class="book-section-grid">
+      <div class="movie-list">
         {% for movie in month.items %}
-          <div class="book-entry-grid">
-            <a href="{{ movie.url }}" class="book-cover">
-              <img src="{{ movie.data.cover | assetUrl }}" alt="{{ movie.title }}">
-              <div class="star-rating">
-                {% for i in range(movie.data.rating) %}⭐{% endfor %}
-              </div>
-            </a>
+          {% set hasReviewText = movie.templateContent | default("") | striptags | trim %}
+          {% set watchDate = movie.data.wdate | default(movie.data.date) %}
+          <div class="movie-list-item">
+            <div class="movie-list-main">
+              {% if hasReviewText %}
+              <a href="{{ movie.url }}" class="movie-list-title">{{ movie.data.title }}</a>
+              {% else %}
+              {# No review text yet: show the title, but don't link it. #}
+              <span class="movie-list-title">{{ movie.data.title }}</span>
+              {% endif %}
+              {% if movie.data.director %}
+              <span class="movie-list-director">by {{ movie.data.director }}</span>
+              {% endif %}
+            </div>
+            {% set movieRating = (movie.data.rating or 0) * 1 %}
+            <div class="movie-list-meta">
+              <span class="stars" role="img" aria-label="{{ movieRating }} out of 5 stars">{% for i in range(5) %}<span class="star">{% if i < movieRating %}★{% else %}☆{% endif %}</span>{% endfor %}</span>
+              <time class="movie-list-date" datetime="{{ watchDate | isoDate }}">{{ watchDate | isoDate }}</time>
+            </div>
           </div>
         {% endfor %}
       </div>
