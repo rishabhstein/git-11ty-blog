@@ -947,6 +947,11 @@ ${plots}
     return DateTime.fromJSDate(new Date(dateObj)).toISODate();
   });
 
+  // Strip a leading "Book review: " so archive lists show the bare title.
+  eleventyConfig.addFilter("bookTitle", function(title) {
+    return String(title || "").replace(/^Book review:\s*/i, "");
+  });
+
   // Full timestamp, or just the day for older posts that have no time
   eleventyConfig.addFilter("isoDateTime", function(dateObj) {
     const iso = new Date(dateObj).toISOString();

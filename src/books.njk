@@ -32,15 +32,27 @@ layout: 'base.njk'
         {{ month.monthName }}
         <span class="archive-month-count">{{ month.items.length }} {% if month.items.length == 1 %}book{% else %}books{% endif %}</span>
       </h5>
-      <div class="book-section-grid">
+      <div class="book-list">
         {% for book in month.items %}
-          <div class="book-entry-grid">
-            <a href="{{ book.url }}" class="book-cover">
-              <img src="{{ book.data.cover | assetUrl }}" alt="{{ book.title }}">
-              <div class="star-rating">
-                {% for i in range(book.data.rating) %}⭐{% endfor %}
-              </div>
-            </a>
+          {% set hasReviewText = book.templateContent | default("") | striptags | trim %}
+          {% set finishDate = book.data.fdate | default(book.date) %}
+          {% set rating = (book.data.rating or 0) * 1 %}
+          <div class="book-list-item">
+            <div class="book-list-main">
+              {% if hasReviewText %}
+              <a href="{{ book.url }}" class="book-list-title">{{ book.data.title | bookTitle }}</a>
+              {% else %}
+              {# No review text yet: show the title, but don't link it. #}
+              <span class="book-list-title">{{ book.data.title | bookTitle }}</span>
+              {% endif %}
+              {% if book.data.author %}
+              <span class="book-list-author">by {{ book.data.author }}</span>
+              {% endif %}
+            </div>
+            <div class="book-list-meta">
+              <span class="stars" role="img" aria-label="{{ rating }} out of 5 stars">{% for i in range(5) %}<span class="star">{% if i < rating %}★{% else %}☆{% endif %}</span>{% endfor %}</span>
+              <time class="book-list-date" datetime="{{ finishDate | isoDate }}">{{ finishDate | isoDate }}</time>
+            </div>
           </div>
         {% endfor %}
       </div>
