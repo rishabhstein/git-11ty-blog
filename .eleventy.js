@@ -1,6 +1,7 @@
 const fs = require("fs");
 const path = require("path");
 const MarkdownIt = require("markdown-it");
+const imageSize = require("./src/_lib/image-size.js");
 
 // Posts store UTC timestamps; CI builds in UTC, but the site shows Brussels days.
 process.env.TZ = "Europe/Brussels";
@@ -789,6 +790,30 @@ ${plots}
       if (!/\sloading=/.test(updated)) updated = updated.replace(/^<img/, '<img loading="lazy"');
       if (!/\sdecoding=/.test(updated)) updated = updated.replace(/^<img/, '<img decoding="async"');
       return updated;
+    });
+  });
+
+  // Give pictures in a post their shape up front, so the space is reserved and
+  // the page doesn't jump when they arrive while someone is scrolling.
+  eleventyConfig.addTransform("imageShapes", function(content) {
+    if (!this.page.outputPath || !this.page.outputPath.endsWith(".html")) return content;
+    const start = content.indexOf('<div class="container-narrow">');
+    if (start < 0) return content;
+
+    return content.slice(0, start) + content.slice(start).replace(/<img\s[^>]*>/g, (tag) => {
+      const src = (tag.match(/\ssrc="([^"]+)"/) || [])[1] || "";
+      const at = src.indexOf("/assets/images/");
+      if (at < 0 || /^https?:/.test(src) || /\s(style|height)=/.test(tag)) return tag;
+      let file;
+      try {
+        file = path.join(process.cwd(), decodeURIComponent(src.slice(at).split(/[?#]/)[0]));
+      } catch {
+        return tag;
+      }
+      const size = imageSize(file);
+      return size
+        ? tag.replace(/^<img/, `<img style="aspect-ratio: auto ${size.width} / ${size.height}"`)
+        : tag;
     });
   });
 

@@ -5343,3 +5343,9 @@ html.lightbox-open {
   line-height: 1;
   color: var(--chart-ink);
 }
+
+/* Posters hosted elsewhere: reserve the usual 2:3 until they load, then use the
+   picture's own shape. */
+.review-cover img {
+  aspect-ratio: auto 2 / 3;
+}
