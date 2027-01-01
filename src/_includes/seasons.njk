@@ -47,7 +47,7 @@
 
     var link = document.createElement("link");
     link.rel = "stylesheet";
-    link.href = "{{ siteRoot }}assets/css/themes/" + season.name + ".css";
+    link.href = "{{ siteRoot }}assets/css/themes/" + season.name + ".css?v=2";
     link.onload = function () {
       document.documentElement.dataset.season = season.name;
       document.body.appendChild(template.content.cloneNode(true));

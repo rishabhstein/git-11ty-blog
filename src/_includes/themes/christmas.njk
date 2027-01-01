@@ -1,8 +1,14 @@
-{# Christmas: snowfall plus a strand of fairy lights.
-   Dates live in src/_data/seasons.json; styles in assets/css/themes/christmas.css. #}
-<ul class="strand" aria-hidden="true">
-  {% for i in range(0, 42) %}<li></li>{% endfor %}
-</ul>
+{# Christmas: a thin string of lights along the top with a little tree hanging
+   from each point where the string is pinned up, and snowfall.
+   Dates live in src/_data/seasons.json; styles in assets/css/themes/christmas.css.
+   Stickers via GIPHY (still frames; the motion is CSS):
+     lights  https://giphy.com/stickers/roverdotcom-christmas-rover-lights-5zslBvVnnBZrvJK2mW
+     tree    https://giphy.com/stickers/christmas-aadal-design-BjYwERjOjhTeabN8Ep #}
+<div class="xmas-string" aria-hidden="true">
+  {% for i in range(1, 4) %}<span class="xmas-lights xmas-lights--{{ i }}"></span>{% endfor %}
+  {# Enough trees for very wide screens; the ones past the edge are cut off. #}
+  {% for i in range(1, 13) %}<span class="xmas-tree" style="--n:{{ i }}"></span>{% endfor %}
+</div>
 <div id="snow-zone" aria-hidden="true">
   <span class="snow-particle" style="--x:5vw; --size:6px; --duration:6s; --delay:0s;"></span>
   <span class="snow-particle" style="--x:15vw; --size:8px; --duration:7s; --delay:0.5s;"></span>
