@@ -3605,6 +3605,11 @@ footer a:focus,
   color: var(--tag-link-color);
 }
 
+/* Total beside the year, same look as the month counts. */
+.archive-year-count {
+  margin-left: 4px;
+}
+
 .archive-month .book-section-grid {
   justify-content: flex-start;
   margin-left: 0;
@@ -3773,50 +3778,6 @@ a.book-list-title:focus {
 }
 
 /* Archive pagination */
-.archive-page-count {
-  font-family: var(--font-ui);
-  font-size: 12px;
-  font-weight: 400;
-  color: var(--tag-link-color);
-}
-
-.archive-pagination {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 12px;
-  margin-top: 18px;
-  padding-top: 12px;
-  border-top: 1px solid var(--panel-border);
-  font-size: 14px;
-}
-
-.archive-pagination a {
-  color: var(--link-color);
-  text-decoration: none;
-}
-
-.archive-pagination a:hover,
-.archive-pagination a:focus {
-  text-decoration: underline;
-}
-
-.archive-pagination-pages {
-  display: flex;
-  gap: 8px;
-}
-
-.archive-pagination-current {
-  font-weight: 700;
-  color: var(--heading-color);
-}
-
-.archive-pagination-disabled {
-  color: var(--tag-link-color);
-  opacity: 0.5;
-}
-
-
 /* Writings list on the home page takes the full row now the status picture is gone. */
 .writing-row-one.writing-row-full {
   grid-template-columns: 1fr;
@@ -5133,4 +5094,252 @@ html.lightbox-open {
   .lightbox-img {
     transition: none;
   }
+}
+
+/* ============================================================
+   Center panel as a card: the page behind it is a light grey, the
+   panel itself white with a hairline border and rounded corners.
+   The text column keeps its 882px; the side padding is added on top.
+   ============================================================ */
+:root {
+  --page-bg: #f2f2f4;
+  --card-bg: #ffffff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page-bg: #0a0a0a;
+    --card-bg: #141414;
+  }
+}
+
+/* On phones the panel fills the screen, so there is no card to draw. */
+@media (min-width: 701px) {
+  html,
+  body {
+    background-color: var(--page-bg);
+  }
+
+  main > .layout-wrapper {
+    --card-pad: clamp(24px, 5vw, 54px);
+    max-width: calc(882px + 2 * var(--card-pad) + 2px);
+    /* body is zoomed by --ui-scale, so undo it to fill the real screen */
+    min-height: calc(100vh / var(--ui-scale) - 24px);
+    margin-top: 12px;
+    margin-bottom: 12px;
+    padding-left: var(--card-pad);
+    padding-right: var(--card-pad);
+    background: var(--card-bg);
+    border: 1px solid var(--panel-border);
+    border-radius: 8px;
+  }
+}
+
+/* The 12px above the card replaces the 12px that was inside it, so titles
+   stay at the same height. */
+@media (min-width: 981px) {
+  main > .layout-wrapper {
+    padding-top: 0;
+  }
+}
+
+/* ============================================================
+   Separate sheets of paper instead of one continuous card.
+   Posts and pages: assets/js/paper-pages.js cuts the panel into A4
+   sheets and adds .paper-pages; the sheets then replace the card.
+   Home page: each full-screen panel is its own sheet, screen-sized so
+   scrolling still turns one panel at a time.
+   ============================================================ */
+@media (min-width: 701px) {
+  .paper-pages body {
+    background-color: transparent; /* the sheets sit behind the content */
+  }
+
+  .paper-pages main > .layout-wrapper {
+    position: relative;
+    padding-bottom: 0;
+    background: none;
+    border-color: transparent;
+  }
+
+  .paper-sheet {
+    position: absolute;
+    left: -1px;
+    right: -1px;
+    z-index: -1;
+    box-sizing: border-box;
+    background: var(--card-bg);
+    border: 1px solid var(--panel-border);
+    border-radius: 8px;
+  }
+
+  .paper-break {
+    display: block;
+  }
+
+  /* Same colour as the sheet; see-through so a quote longer than one sheet
+     doesn't paint over the gap. */
+  .paper-pages .portal-center blockquote {
+    background: none;
+  }
+
+  main > .layout-wrapper:has(.home-panels) {
+    padding-bottom: 0;
+    background: none;
+    border-color: transparent;
+    border-top-width: 0; /* so the first sheet rests exactly at the top */
+  }
+
+  .home-panels > .home-panel {
+    /* 12px of grey above and below each sheet on screen */
+    min-height: calc(100svh / var(--ui-scale) - 24px);
+    margin: 0 calc(-1 * var(--card-pad)) 24px;
+    padding-left: var(--card-pad);
+    padding-right: var(--card-pad);
+    scroll-margin-top: 12px;
+    background: var(--card-bg);
+    border: 1px solid var(--panel-border);
+    border-radius: 8px;
+  }
+
+  .home-panels > .home-panel:last-child {
+    margin-bottom: 0;
+  }
+}
+
+@media (min-width: 701px) and (max-width: 980px) {
+  /* The room for the side tabs goes inside the sheet, not above it. */
+  main > .layout-wrapper:has(.home-panels) {
+    padding-top: 0;
+  }
+}
+
+/* Home page covers: same size as before, spread so each row reaches both
+   edges of the text column instead of leaving a strip empty on the right.
+   A grid keeps a short last row lined up with the one above. */
+@media (min-width: 701px) {
+  .home-panel .book-section-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, 150px);
+    justify-content: space-between;
+    row-gap: 1.5rem;
+  }
+}
+
+/* Page number in the bottom right corner of every sheet. */
+@media (min-width: 701px) {
+  .paper-sheets,
+  .home-panels {
+    counter-reset: sheet;
+  }
+
+  .paper-sheet,
+  .home-panels > .home-panel {
+    counter-increment: sheet;
+  }
+
+  .home-panels > .home-panel {
+    position: relative;
+  }
+
+  .paper-sheet::after,
+  .home-panels > .home-panel::after {
+    content: counter(sheet);
+    position: absolute;
+    right: 26px;
+    bottom: 20px;
+    font-family: var(--font-ui);
+    font-size: 13px;
+    line-height: 1;
+    color: var(--chart-ink);
+  }
+}
+
+/* Links inside a post's text: turn blue on hover instead of lifting, which
+   looked odd mid-sentence. Links everywhere else keep the lift. */
+:root {
+  --post-link-hover: #1f3f8f;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --post-link-hover: #8fb4ff; /* dark blue is unreadable on the dark sheet */
+  }
+}
+
+.main-article .container-narrow a:is(:hover, :focus-visible) {
+  top: 0 !important;
+  color: var(--post-link-hover);
+}
+
+/* Title page of the "book": the first sheet on the home page. */
+.home-panels > .home-panel.title-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 20vh;
+  padding-bottom: 9vh;
+  text-align: center;
+  counter-increment: none; /* title pages aren't numbered */
+}
+
+.home-panels > .home-panel.title-page::after {
+  content: none;
+}
+
+.portal-layout .portal-center .title-page :is(h1, p) {
+  margin: 0;
+  text-align: center;
+}
+
+.title-page-head {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+}
+
+.portal-layout .portal-center .title-page-title {
+  font-family: var(--font-title);
+  font-size: clamp(44px, 6vw, 76px);
+  font-weight: 500;
+  line-height: 1.1;
+  color: var(--heading-color);
+}
+
+.portal-layout .portal-center .title-page-subtitle {
+  max-width: 30em;
+  text-wrap: balance;
+  font-family: var(--font-title);
+  font-size: clamp(19px, 1vw + 12px, 24px);
+  font-style: italic;
+  line-height: 1.4;
+}
+
+.portal-layout .portal-center .title-page-author {
+  font-family: var(--font-title);
+  font-size: clamp(21px, 1vw + 14px, 27px);
+  line-height: 1.3;
+}
+
+.title-page-foot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.title-page-emblem {
+  display: block;
+  width: 64px;
+  height: 64px;
+}
+
+.portal-layout .portal-center .title-page-years {
+  font-family: var(--font-ui);
+  font-size: 13px;
+  letter-spacing: 0.12em;
+  line-height: 1;
+  color: var(--chart-ink);
 }

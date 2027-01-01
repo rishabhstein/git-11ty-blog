@@ -11,6 +11,21 @@ layout: 'base.njk'
     {% set featuredUrl = "" %}
 
     {# Each .home-panel fills the screen; scrolling snaps from one to the next. #}
+    {# Title page, as in a printed book. It carries no page number, so Recent is still page 1. #}
+    {% set firstYear = collections.postArchiveYears | last %}
+    {% set latestYear = collections.postArchiveYears | first %}
+    <div class="home-panel title-page" id="title-page">
+      <header class="title-page-head">
+        <h1 class="title-page-title">{{ site.name }}</h1>
+        <p class="title-page-subtitle">{{ site.description }}</p>
+      </header>
+      <p class="title-page-author">Rishabh P. Sharma</p>
+      <footer class="title-page-foot">
+        <img class="title-page-emblem" src="/assets/logo.png" alt="" width="64" height="64">
+        <p class="title-page-years">{{ firstYear }} – {{ latestYear }}</p>
+      </footer>
+    </div>
+
     <div class="home-panel" id="recent">
       <h4 class="telegraph-section-title">Recent</h4>
 

@@ -18,23 +18,18 @@ title: Archives
     {% endfor %}
   </p>
 
-  <h4>{{ currentYear }}</h4>
-
   {% set currentYearPosts = collections.postArchive | itemsForYear(currentYear) %}
+  <h4>
+    {{ currentYear }}
+    <span class="archive-month-count archive-year-count">{{ currentYearPosts.length }} {% if currentYearPosts.length == 1 %}post{% else %}posts{% endif %}</span>
+  </h4>
+
   <ul class="entry-list">
     {% for post in currentYearPosts %}
-      {% if loop.index <= 15 %}
       <li class="entry-item{% if post.data.highlight %} writing-highlight{% endif %}">
         <a href="{{ post.url }}" class="entry-title">{{ post.data.title }}</a>
         <time class="entry-date" datetime="{{ post.date | isoDate }}">{{ post.date | postDate }}</time>
       </li>
-      {% endif %}
     {% endfor %}
   </ul>
-
-  {% if currentYearPosts.length > 25 %}
-  <nav class="archive-pagination" aria-label="Archive pages">
-    <a href="/archives/{{ currentYear }}/page/2/">Older posts from {{ currentYear }} &rarr;</a>
-  </nav>
-  {% endif %}
 </div>

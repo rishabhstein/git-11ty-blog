@@ -822,7 +822,7 @@ ${plots}
 
   eleventyConfig.addGlobalData("site", {
     name: "Sigmarootpi",
-    description: "Rishabh's online home: writing, books, movies, workouts and whatever else I keep a record of.",
+    description: "A personal blog and online garden of a human who writes at the intersection of Science and Philosophy, and keeps a log of his activities.",
     url: siteUrl,
     pathPrefix: sitePathPrefix,
     webmentionEndpoint,
@@ -1155,29 +1155,6 @@ ${plots}
 
   eleventyConfig.addCollection("postArchiveYears", function(collectionApi) {
     return uniqueYearsDescending(collectionApi.getFilteredByTag("post"));
-  });
-
-  // One entry per (year, page) so long years split across several archive pages.
-  eleventyConfig.addCollection("postArchiveYearPages", function(collectionApi) {
-    const posts = sortNewestFirst(collectionApi.getFilteredByTag("post"));
-    const pageSize = 15;
-    const pages = [];
-
-    for (const year of uniqueYearsDescending(posts)) {
-      const yearPosts = posts.filter((post) => post.date.getFullYear() === year);
-      const totalPages = Math.max(1, Math.ceil(yearPosts.length / pageSize));
-
-      for (let index = 0; index < totalPages; index += 1) {
-        pages.push({
-          year,
-          pageNumber: index + 1,
-          totalPages,
-          posts: yearPosts.slice(index * pageSize, (index + 1) * pageSize),
-        });
-      }
-    }
-
-    return pages;
   });
 
   eleventyConfig.addCollection("bookArchiveYears", function(collectionApi) {

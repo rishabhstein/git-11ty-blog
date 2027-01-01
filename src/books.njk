@@ -23,9 +23,12 @@ layout: 'base.njk'
     {% endfor %}
   </p>
 
-  <h4>{{ currentYear }}</h4>
-
   {% set yearBooks = collections.bookArchive | itemsForYear(currentYear) %}
+  <h4>
+    {{ currentYear }}
+    <span class="archive-month-count archive-year-count">{{ yearBooks.length }} {% if yearBooks.length == 1 %}book{% else %}books{% endif %}</span>
+  </h4>
+
   {% for month in yearBooks | groupByMonth %}
     <section class="archive-month" id="month-{{ month.key }}">
       <h5 class="archive-month-title">

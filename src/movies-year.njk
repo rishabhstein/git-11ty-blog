@@ -19,9 +19,12 @@ eleventyExcludeFromCollections: true
     {% endfor %}
   </p>
 
-  <h4>{{ archiveYear }}</h4>
-
   {% set yearMovies = collections.movieArchive | itemsForYear(archiveYear) %}
+  <h4>
+    {{ archiveYear }}
+    <span class="archive-month-count archive-year-count">{{ yearMovies.length }} {% if yearMovies.length == 1 %}film{% else %}films{% endif %}</span>
+  </h4>
+
   {% for month in yearMovies | groupByMonth %}
     <section class="archive-month" id="month-{{ month.key }}">
       <h5 class="archive-month-title">
