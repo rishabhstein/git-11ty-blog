@@ -12,6 +12,7 @@
   var root = document.documentElement;
   var GAP = 24;      // space between sheets
   var PAD = 64;      // empty margin at the top and bottom of a sheet
+  var MIN_FILL = 90; // leave smaller blanks than this (about three lines) alone
   var KEEP = 100;    // a heading needs this much room under it, or it moves too
   var A4 = 297 / 210;
 
@@ -21,6 +22,7 @@
 
   var moved = [];    // [element, previous inline margin-top, previous inline height]
   var breaks = [];   // spacers inside split paragraphs
+  var floated = [];  // [picture, marker left at its place in the post]
   var scale = 1, sheetH = 0, step = 0;
   var lastW = 0, lastH = 0, queued = false;
 
@@ -47,19 +49,68 @@
   function limitOf(page) { return page * step + sheetH - PAD; }
   function startOf(page) { return page * step + PAD; }
 
+  function unmove(m) {
+    m[0].style.marginTop = m[1];
+    m[0].style.height = m[2];
+  }
+
   function clear() {
+    floated.reverse().forEach(function (f) { f[1].replaceWith(f[0]); });
+    floated = [];
     breaks.forEach(function (s) {
       var parent = s.parentNode;
       if (!parent) return;
       s.remove();
       parent.normalize();
     });
-    moved.forEach(function (m) {
-      m[0].style.marginTop = m[1];
-      m[0].style.height = m[2];
-    });
+    moved.reverse().forEach(unmove);
     breaks = [];
     moved = [];
+  }
+
+  // Pictures in a post's text that may drift down past the text after them.
+  function canFloat(el) {
+    return el.parentNode.matches(".container-narrow main") &&
+      !el.matches(".writing-post-cover, .review-cover") &&
+      !el.querySelector("iframe, video") && // moving these would reload them
+      (el.matches(".gallery, figure, img") ||
+        (el.tagName === "P" && el.querySelector("img") && !el.textContent.trim()));
+  }
+
+  function isText(el) {
+    return el && /^(P|UL|OL|BLOCKQUOTE)$/.test(el.tagName) &&
+      el.textContent.trim() && !el.querySelector("img, iframe, video");
+  }
+
+  // As in a printed book: when a picture doesn't fit on the rest of the sheet,
+  // the text after it moves up to fill the space and the picture follows that
+  // text. It never passes a heading or another picture. Returns the blocks
+  // that were placed along the way.
+  function floatDown(el) {
+    var done = [];
+    var b = box(el);
+    var page = pageOf(b.top);
+    var first = el.matches(".gallery") && el.firstElementChild || el;
+    if (!b.height || box(first).bottom <= limitOf(page) ||
+        limitOf(page) - b.top < MIN_FILL) return done;
+
+    var marker = document.createComment("picture");
+    el.before(marker);
+    for (var next = el.nextElementSibling; isText(next); next = el.nextElementSibling) {
+      var before = moved.length;
+      next.after(el);
+      place(next);
+      if (pageOf(box(next).top) > page) {
+        // Nothing of this block fitted: the picture goes back in front of it.
+        moved.splice(before).reverse().forEach(unmove);
+        next.before(el);
+        break;
+      }
+      done.push(next);
+      if (pageOf(box(el).top) > page || box(next).bottom > limitOf(page)) break;
+    }
+    if (done.length) floated.push([el, marker]); else marker.remove();
+    return done;
   }
 
   function moveTo(el, y) {
@@ -223,7 +274,12 @@
         (/flex/.test(style.display) && /^row/.test(style.flexDirection))) {
       placeRows(el, kids.filter(function (k) { return !skip(k, getComputedStyle(k)); }));
     } else {
-      kids.forEach(place);
+      var placed = [];
+      kids.forEach(function (kid) {
+        if (placed.indexOf(kid) >= 0) return;
+        if (canFloat(kid)) placed = placed.concat(floatDown(kid));
+        place(kid);
+      });
     }
   }
 
