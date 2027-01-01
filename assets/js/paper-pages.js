@@ -19,7 +19,7 @@
   sheets.className = "paper-sheets";
   sheets.setAttribute("aria-hidden", "true");
 
-  var moved = [];    // [element, previous inline margin-top]
+  var moved = [];    // [element, previous inline margin-top, previous inline height]
   var breaks = [];   // spacers inside split paragraphs
   var scale = 1, sheetH = 0, step = 0;
   var lastW = 0, lastH = 0, queued = false;
@@ -54,13 +54,16 @@
       s.remove();
       parent.normalize();
     });
-    moved.forEach(function (m) { m[0].style.marginTop = m[1]; });
+    moved.forEach(function (m) {
+      m[0].style.marginTop = m[1];
+      m[0].style.height = m[2];
+    });
     breaks = [];
     moved = [];
   }
 
   function moveTo(el, y) {
-    moved.push([el, el.style.marginTop]);
+    moved.push([el, el.style.marginTop, el.style.height]);
     var margin = parseFloat(getComputedStyle(el).marginTop) || 0;
     // Collapsing margins can swallow part of the first try; correct once.
     for (var i = 0; i < 2; i++) {
@@ -177,8 +180,9 @@
     moveTo(el, startOf(page + 1));
   }
 
-  // Grids and wrapping rows: everything in a row moves together.
-  function placeRows(kids) {
+  // Grids and wrapping rows: everything in a row moves together. When it is the
+  // first row, the whole grid moves, so the space stays outside it.
+  function placeRows(grid, kids) {
     for (var i = 0; i < kids.length;) {
       var first = box(kids[i]);
       var bottom = first.bottom;
@@ -190,13 +194,23 @@
       }
       var page = pageOf(first.top);
       if (bottom > limitOf(page) && bottom - first.top <= sheetH - 2 * PAD) {
+        if (i === 0) {
+          moveTo(grid, startOf(page + 1) - (first.top - box(grid).top));
+          i = j;
+          continue;
+        }
         var shift = startOf(page + 1) - first.top;
         // Read every margin first: writing one moves the rest of the row.
         kids.slice(i, j).map(function (k) {
-          return [k, (parseFloat(getComputedStyle(k).marginTop) || 0) + shift];
-        }).forEach(function (m) {
-          moved.push([m[0], m[0].style.marginTop]);
+          return [k, (parseFloat(getComputedStyle(k).marginTop) || 0) + shift, box(k).height];
+        }).map(function (m) {
+          moved.push([m[0], m[0].style.marginTop, m[0].style.height]);
           m[0].style.marginTop = m[1] + "px";
+          return m;
+        }).forEach(function (m) {
+          // Items that fill their row (height: 100%) would grow by the added
+          // space and spill over what follows: hold them at their own height.
+          if (Math.abs(box(m[0]).height - m[2]) > 0.5) m[0].style.height = m[2] + "px";
         });
       }
       i = j;
@@ -207,7 +221,7 @@
     var kids = Array.prototype.slice.call(el.children);
     if (/grid/.test(style.display) ||
         (/flex/.test(style.display) && /^row/.test(style.flexDirection))) {
-      placeRows(kids.filter(function (k) { return !skip(k, getComputedStyle(k)); }));
+      placeRows(el, kids.filter(function (k) { return !skip(k, getComputedStyle(k)); }));
     } else {
       kids.forEach(place);
     }
