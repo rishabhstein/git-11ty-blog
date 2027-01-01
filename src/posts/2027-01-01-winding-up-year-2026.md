@@ -1,6 +1,6 @@
 ---
 title: "Winding up year 2026"
-date: 2027-01-01T09:40:48Z
+date: 2026-12-31T18:20:48Z
 tags: ["windup"]
 location: "Muzaffarnagar, India"
 ---
