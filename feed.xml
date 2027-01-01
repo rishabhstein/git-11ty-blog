@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Sigmarootpi</title>
+    <link>https://blog.rishabhps.com</link>
+    <atom:link href="https://blog.rishabhps.com/feed.xml" rel="self" type="application/rss+xml" />
+    <description>An outdated habbit of spitting my thoughts online</description>
+    <language>en</language>
+    <item>
+      <title>Winding up year 2026</title>
+      <link>https://blog.rishabhps.com/posts/2027-01-01-winding-up-year-2026/</link>
+      <description><![CDATA[<p>It's time to write up a post concluding 2026 which was overall a peaceful year for me. In this year, my wife gave birth to a baby boy, our firstborn, who is now eleven months old. Seeing him growing from a helpless baby to an active toddler is a blessing. It made me appreciate life more. Although, I was not with my family all the time due to my postdoc work overseas, talking to my wife and son on daily video calls and visiting them every 3-4 months were still enough to make me feel blessed. I guess having a baby changes parents a lot. They become less egocentric and more generous toward others, unless there is a danger.</p>
+<p>On the other hand, as a human being, as a biologically evolving species, this year brought excitement as well as worry. Three mathematical problems, which were a hundred years old and very hard to solve, were solved by artificial intelligence over the course of only a few months. It was unimaginable till the previous year. I also started using it in my research work and felt that AI surpassed human intellect (at least based on current <a href="https://en.wikipedia.org/wiki/Intellect">definition of intellect</a>) and became way smarter than any other human scientist ever existed on earth. I often wondered about the future of academics, research, and my career as a researcher. What will happen to future generations? Will they stop learning?</p>
+<p>As a self-hosting geek, this year's adventure was full of AI experiments with a focus toward using local AI models. I not only learnt about technical specs of different AI models, but also how to choose one from existing models based on my server specifications. At present, my favorite model is <em>Qwen4-35B-A3B</em> which can be run without GPUs with limited context length. I also explored agentic AI, and deployed <a href="https://hermesagent.com/">Hermes agents</a> almost in all of my computers. This is crazy because it can do things autonomously, which is good and bad at the same time. I need to keep it in a sandbox environment to prevent it from going rogue. It manages my home-lab, checks my job application status, and generates images (using image-generating models) with just text messages. Using Claude I also developed tools for my local model such as a browsing agent with an inbuilt Kokoro reader. I need to finish the draft blogpost related to these developments, which I will publish as soon as I can.</p>
+<h4>Writings</h4>
+<p>This year I wrote thirty blog posts, including seventeen word-vomit posts. I wrote less than the previous year, almost half. The reason is that I was slightly demotivated and confused about the topics to write. I had ideas but the topics were deep. So they needed some effort and research, which resulted in hesitation in writing. Also, I spent most time in writing reviews of books and movies, which decreased my available time to write blogposts. Although, I wrote a few blogposts, two of them became popular this year. Many fellow bloggers took my <a href="https://blog.rishabhps.com/posts/2026-05-28-ai-blog-question-challenge/">AI blog question challenge</a> which taught me more about others AI usage.</p>
+<h4>Reading</h4>
+<p>Comparing to the previous year where I only read nine books, this year I improved a bit and finished fourteen books. On average, I read 1.1 books per month, mostly in evening sessions before going to sleep. A few of my favorite books are <a href="https://blog.rishabhps.com/books/2026-08-26-project-hail-mary/">Project Hail Mary by Andy Weir</a> and <a href="https://blog.rishabhps.com/books/2026-09-28-one-hundred-years-of-solitude/">One Hundred Years of Solitude</a>. September was the month where I finished five books, including two short books of <em>Haruki Murakami</em>.</p>
+<h4>Watching</h4>
+<p>Its interesting to correlate reading and watching in a post because they are anti-correlated. More reading leads to less watching, and vice versa. This year I watched forty-six movies and seven TV series with different seasons. My favorite movie of the year is <a href="https://blog.rishabhps.com/movies/1786910620639/">The Odyssey</a> by Nolan, and favorite series are <a href="https://blog.rishabhps.com/movies/1768838673649/">Rome</a> and <a href="https://blog.rishabhps.com/movies/1779396189582/">The Chosen</a>.</p>
+<h4>Sport Activity</h4>
+<p>I started recording my <a href="https://blog.rishabhps.com/workout/">sport activity</a> this year so I have no data to compare from previous years. However, I feel I was more active this year than 2025. I finished seventy three workouts with mostly running, and completed 157 kilometers. My total active hours are twenty eight hours and twenty five minutes. My most active months are April and May, when I came back to Brussels. However, the activity decreased in June-July when I needed to travel again for a conference and to visit my family. Following which, the activity increased again as I returned, but soon winter made it hard to run due to shorter days. I feel positive about it because on average I was active once in every five days. Next year, I will try to improve it further.</p>
+<p>Overall, this year I spent more time on logging my activities and reviewing, and less on writing thoughtful content. I feel less satisfied about it. So next year I am going to focus on more writing rather than just reviewing. I also expect that my running will improve. My job contract will finish in October next year so I will also start doing a job hunt again.</p>
+<p>Time to say goodbye to 2026.</p>
+<p class="post-footer"><hr>
+    <span> Do not want to see all posts? Likes writing only? You can subscribe to <a href="https://blog.rishabhps.com/feed/writing.xml/">writing feed.</a></span> <br>
+    <a href="mailto:hello@rishabhps.com?subject=Blogentry%3A%20Winding%20up%20year%202026">Reply by email </a> &middot;
+    <a href="https://webmention.io/blog.rishabhps.com/webmention"> Send a webmention </a>&middot;
+    <a href="https://blog.rishabhps.com/guestbook/"> Sign my Guestbook</a>    
+    </p>]]></description>
+      <content:encoded><![CDATA[<p>It's time to write up a post concluding 2026 which was overall a peaceful year for me. In this year, my wife gave birth to a baby boy, our firstborn, who is now eleven months old. Seeing him growing from a helpless baby to an active toddler is a blessing. It made me appreciate life more. Although, I was not with my family all the time due to my postdoc work overseas, talking to my wife and son on daily video calls and visiting them every 3-4 months were still enough to make me feel blessed. I guess having a baby changes parents a lot. They become less egocentric and more generous toward others, unless there is a danger.</p>
+<p>On the other hand, as a human being, as a biologically evolving species, this year brought excitement as well as worry. Three mathematical problems, which were a hundred years old and very hard to solve, were solved by artificial intelligence over the course of only a few months. It was unimaginable till the previous year. I also started using it in my research work and felt that AI surpassed human intellect (at least based on current <a href="https://en.wikipedia.org/wiki/Intellect">definition of intellect</a>) and became way smarter than any other human scientist ever existed on earth. I often wondered about the future of academics, research, and my career as a researcher. What will happen to future generations? Will they stop learning?</p>
+<p>As a self-hosting geek, this year's adventure was full of AI experiments with a focus toward using local AI models. I not only learnt about technical specs of different AI models, but also how to choose one from existing models based on my server specifications. At present, my favorite model is <em>Qwen4-35B-A3B</em> which can be run without GPUs with limited context length. I also explored agentic AI, and deployed <a href="https://hermesagent.com/">Hermes agents</a> almost in all of my computers. This is crazy because it can do things autonomously, which is good and bad at the same time. I need to keep it in a sandbox environment to prevent it from going rogue. It manages my home-lab, checks my job application status, and generates images (using image-generating models) with just text messages. Using Claude I also developed tools for my local model such as a browsing agent with an inbuilt Kokoro reader. I need to finish the draft blogpost related to these developments, which I will publish as soon as I can.</p>
+<h4>Writings</h4>
+<p>This year I wrote thirty blog posts, including seventeen word-vomit posts. I wrote less than the previous year, almost half. The reason is that I was slightly demotivated and confused about the topics to write. I had ideas but the topics were deep. So they needed some effort and research, which resulted in hesitation in writing. Also, I spent most time in writing reviews of books and movies, which decreased my available time to write blogposts. Although, I wrote a few blogposts, two of them became popular this year. Many fellow bloggers took my <a href="https://blog.rishabhps.com/posts/2026-05-28-ai-blog-question-challenge/">AI blog question challenge</a> which taught me more about others AI usage.</p>
+<h4>Reading</h4>
+<p>Comparing to the previous year where I only read nine books, this year I improved a bit and finished fourteen books. On average, I read 1.1 books per month, mostly in evening sessions before going to sleep. A few of my favorite books are <a href="https://blog.rishabhps.com/books/2026-08-26-project-hail-mary/">Project Hail Mary by Andy Weir</a> and <a href="https://blog.rishabhps.com/books/2026-09-28-one-hundred-years-of-solitude/">One Hundred Years of Solitude</a>. September was the month where I finished five books, including two short books of <em>Haruki Murakami</em>.</p>
+<h4>Watching</h4>
+<p>Its interesting to correlate reading and watching in a post because they are anti-correlated. More reading leads to less watching, and vice versa. This year I watched forty-six movies and seven TV series with different seasons. My favorite movie of the year is <a href="https://blog.rishabhps.com/movies/1786910620639/">The Odyssey</a> by Nolan, and favorite series are <a href="https://blog.rishabhps.com/movies/1768838673649/">Rome</a> and <a href="https://blog.rishabhps.com/movies/1779396189582/">The Chosen</a>.</p>
+<h4>Sport Activity</h4>
+<p>I started recording my <a href="https://blog.rishabhps.com/workout/">sport activity</a> this year so I have no data to compare from previous years. However, I feel I was more active this year than 2025. I finished seventy three workouts with mostly running, and completed 157 kilometers. My total active hours are twenty eight hours and twenty five minutes. My most active months are April and May, when I came back to Brussels. However, the activity decreased in June-July when I needed to travel again for a conference and to visit my family. Following which, the activity increased again as I returned, but soon winter made it hard to run due to shorter days. I feel positive about it because on average I was active once in every five days. Next year, I will try to improve it further.</p>
+<p>Overall, this year I spent more time on logging my activities and reviewing, and less on writing thoughtful content. I feel less satisfied about it. So next year I am going to focus on more writing rather than just reviewing. I also expect that my running will improve. My job contract will finish in October next year so I will also start doing a job hunt again.</p>
+<p>Time to say goodbye to 2026.</p>
+<p class="post-footer"><hr>
+    <span> Do not want to see all posts? Likes writing only? You can subscribe to <a href="https://blog.rishabhps.com/feed/writing.xml/">writing feed.</a></span> <br>
+    <a href="mailto:hello@rishabhps.com?subject=Blogentry%3A%20Winding%20up%20year%202026">Reply by email </a> &middot;
+    <a href="https://webmention.io/blog.rishabhps.com/webmention"> Send a webmention </a>&middot;
+    <a href="https://blog.rishabhps.com/guestbook/"> Sign my Guestbook</a>    
+    </p>]]></content:encoded>
+      <pubDate>Thu, 31 Dec 2026 19:20:48 +0100</pubDate>
+      <dc:creator>Rishabh</dc:creator>
+      <guid>https://blog.rishabhps.com/posts/2027-01-01-winding-up-year-2026/</guid>
+    </item>
+    <item>
+      <title>Dune: Part Two (2024)</title>
+      <link>https://blog.rishabhps.com/movies/1798777484923/</link>
+      <description><![CDATA[
+        <figure class="feed-entry-cover">
+          <img src="https://blog.rishabhps.com/assets/images/movie_covers/2027-01-01-1798777484923-dune-part-two-2024.webp" alt="Cover image for Dune: Part Two (2024)" width="240">
+        </figure><p class="post-footer"><hr>
+    <span> Do not want to see all posts? Likes writing only? You can subscribe to <a href="https://blog.rishabhps.com/feed/writing.xml/">writing feed.</a></span> <br>
+    <a href="mailto:hello@rishabhps.com?subject=Blogentry%3A%20Dune%3A%20Part%20Two%20(2024)">Reply by email </a> &middot;
+    <a href="https://webmention.io/blog.rishabhps.com/webmention"> Send a webmention </a>&middot;
+    <a href="https://blog.rishabhps.com/guestbook/"> Sign my Guestbook</a>    
+    </p>]]></description>
+      <content:encoded><![CDATA[
+        <figure class="feed-entry-cover">
+          <img src="https://blog.rishabhps.com/assets/images/movie_covers/2027-01-01-1798777484923-dune-part-two-2024.webp" alt="Cover image for Dune: Part Two (2024)" width="240">
+        </figure><p class="post-footer"><hr>
+    <span> Do not want to see all posts? Likes writing only? You can subscribe to <a href="https://blog.rishabhps.com/feed/writing.xml/">writing feed.</a></span> <br>
+    <a href="mailto:hello@rishabhps.com?subject=Blogentry%3A%20Dune%3A%20Part%20Two%20(2024)">Reply by email </a> &middot;
+    <a href="https://webmention.io/blog.rishabhps.com/webmention"> Send a webmention </a>&middot;
+    <a href="https://blog.rishabhps.com/guestbook/"> Sign my Guestbook</a>    
+    </p>]]></content:encoded>
+      <pubDate>Sun, 27 Dec 2026 05:24:44 +0100</pubDate>
+      <dc:creator>Rishabh</dc:creator>
+      <guid>https://blog.rishabhps.com/movies/1798777484923/</guid>
+    </item>
+    <item>
+      <title>Dune (2021)</title>
+      <link>https://blog.rishabhps.com/movies/1798777440142/</link>
+      <description><![CDATA[
+        <figure class="feed-entry-cover">
+          <img src="https://blog.rishabhps.com/assets/images/movie_covers/2027-01-01-1798777440142-dune-2021.webp" alt="Cover image for Dune (2021)" width="240">
+        </figure><p class="post-footer"><hr>
+    <span> Do not want to see all posts? Likes writing only? You can subscribe to <a href="https://blog.rishabhps.com/feed/writing.xml/">writing feed.</a></span> <br>
+    <a href="mailto:hello@rishabhps.com?subject=Blogentry%3A%20Dune%20(2021)">Reply by email </a> &middot;
+    <a href="https://webmention.io/blog.rishabhps.com/webmention"> Send a webmention </a>&middot;
+    <a href="https://blog.rishabhps.com/guestbook/"> Sign my Guestbook</a>    
+    </p>]]></description>
+      <content:encoded><![CDATA[
+        <figure class="feed-entry-cover">
+          <img src="https://blog.rishabhps.com/assets/images/movie_covers/2027-01-01-1798777440142-dune-2021.webp" alt="Cover image for Dune (2021)" width="240">
+        </figure><p class="post-footer"><hr>
+    <span> Do not want to see all posts? Likes writing only? You can subscribe to <a href="https://blog.rishabhps.com/feed/writing.xml/">writing feed.</a></span> <br>
+    <a href="mailto:hello@rishabhps.com?subject=Blogentry%3A%20Dune%20(2021)">Reply by email </a> &middot;
+    <a href="https://webmention.io/blog.rishabhps.com/webmention"> Send a webmention </a>&middot;
+    <a href="https://blog.rishabhps.com/guestbook/"> Sign my Guestbook</a>    
+    </p>]]></content:encoded>
+      <pubDate>Sun, 27 Dec 2026 05:23:59 +0100</pubDate>
+      <dc:creator>Rishabh</dc:creator>
+      <guid>https://blog.rishabhps.com/movies/1798777440142/</guid>
+    </item>
+    <item>
+      <title>Lawrence of Arabia (1962)</title>
+      <link>https://blog.rishabhps.com/movies/1798777318287/</link>
+      <description><![CDATA[
+        <figure class="feed-entry-cover">
+          <img src="https://blog.rishabhps.com/assets/images/movie_covers/2027-01-01-1798777317801-lawrence-of-arabia.jpg" alt="Cover image for Lawrence of Arabia (1962)" width="240">
+        </figure><p class="post-footer"><hr>
+    <span> Do not want to see all posts? Likes writing only? You can subscribe to <a href="https://blog.rishabhps.com/feed/writing.xml/">writing feed.</a></span> <br>
+    <a href="mailto:hello@rishabhps.com?subject=Blogentry%3A%20Lawrence%20of%20Arabia%20(1962)">Reply by email </a> &middot;
+    <a href="https://webmention.io/blog.rishabhps.com/webmention"> Send a webmention </a>&middot;
+    <a href="https://blog.rishabhps.com/guestbook/"> Sign my Guestbook</a>    
+    </p>]]></description>
+      <content:encoded><![CDATA[
+        <figure class="feed-entry-cover">
+          <img src="https://blog.rishabhps.com/assets/images/movie_covers/2027-01-01-1798777317801-lawrence-of-arabia.jpg" alt="Cover image for Lawrence of Arabia (1962)" width="240">
+        </figure><p class="post-footer"><hr>
+    <span> Do not want to see all posts? Likes writing only? You can subscribe to <a href="https://blog.rishabhps.com/feed/writing.xml/">writing feed.</a></span> <br>
+    <a href="mailto:hello@rishabhps.com?subject=Blogentry%3A%20Lawrence%20of%20Arabia%20(1962)">Reply by email </a> &middot;
+    <a href="https://webmention.io/blog.rishabhps.com/webmention"> Send a webmention </a>&middot;
+    <a href="https://blog.rishabhps.com/guestbook/"> Sign my Guestbook</a>    
+    </p>]]></content:encoded>
+      <pubDate>Mon, 14 Dec 2026 05:21:57 +0100</pubDate>
+      <dc:creator>Rishabh</dc:creator>
+      <guid>https://blog.rishabhps.com/movies/1798777318287/</guid>
+    </item>
+    <item>
+      <title>Avengers: Endgame (2019)</title>
+      <link>https://blog.rishabhps.com/movies/1798777232719/</link>
+      <description><![CDATA[
+        <figure class="feed-entry-cover">
+          <img src="https://blog.rishabhps.com/assets/images/movie_covers/2027-01-01-1798777232255-avengers-endgame-2019.jpg" alt="Cover image for Avengers: Endgame (2019)" width="240">
+        </figure><p class="post-footer"><hr>
+    <span> Do not want to see all posts? Likes writing only? You can subscribe to <a href="https://blog.rishabhps.com/feed/writing.xml/">writing feed.</a></span> <br>
+    <a href="mailto:hello@rishabhps.com?subject=Blogentry%3A%20Avengers%3A%20Endgame%20(2019)">Reply by email </a> &middot;
+    <a href="https://webmention.io/blog.rishabhps.com/webmention"> Send a webmention </a>&middot;
+    <a href="https://blog.rishabhps.com/guestbook/"> Sign my Guestbook</a>    
+    </p>]]></description>
+      <content:encoded><![CDATA[
+        <figure class="feed-entry-cover">
+          <img src="https://blog.rishabhps.com/assets/images/movie_covers/2027-01-01-1798777232255-avengers-endgame-2019.jpg" alt="Cover image for Avengers: Endgame (2019)" width="240">
+        </figure><p class="post-footer"><hr>
+    <span> Do not want to see all posts? Likes writing only? You can subscribe to <a href="https://blog.rishabhps.com/feed/writing.xml/">writing feed.</a></span> <br>
+    <a href="mailto:hello@rishabhps.com?subject=Blogentry%3A%20Avengers%3A%20Endgame%20(2019)">Reply by email </a> &middot;
+    <a href="https://webmention.io/blog.rishabhps.com/webmention"> Send a webmention </a>&middot;
+    <a href="https://blog.rishabhps.com/guestbook/"> Sign my Guestbook</a>    
+    </p>]]></content:encoded>
+      <pubDate>Sat, 05 Dec 2026 05:20:31 +0100</pubDate>
+      <dc:creator>Rishabh</dc:creator>
+      <guid>https://blog.rishabhps.com/movies/1798777232719/</guid>
+    </item>
+    <item>
+      <title>Is Apple Watch a new surveillance tool?</title>
+      <link>https://blog.rishabhps.com/posts/2026-12-02-is-apple-watch-a-new-surveillance-tool/</link>
+      <description><![CDATA[<p>I found this article from <a href="https://www.404media.co/apple-watch-siri-recap-live-rewind-privacy/">404 media</a>:</p>
+<blockquote style="margin:1rem 0;padding:0.9rem 1rem;border-left:5px solid #ffd84d;background:#fff8d6;color:#1b1b1b;font-style:italic">
+<p>The summary of the conversation appeared on my Watch and iPhone, including how he managed to get a copy of Grand Theft Auto VI for cheaper thanks to a method I’m not going to write here.</p>
+</blockquote>
+<p>Everything today is about data collection, especially to train big company's AI models. In pre-AI era, it used to be about collecting online information of users and selling it for target advertisements. Meta was already at the top of it, but last year they went one step further. They built smart glasses with camera so that users could record their surroundings and people. In return, Meta wanted to collect that data  in addition to your money (cost of glasses). But this backfired when they faced strong backlash from public.</p>
+<p>Now Apple came up with a new idea—always listening smartwatches. This is troubling because in case of  Meta's glasses those were easily spot-able. But Apple watches are already a very popular product. So its harder to distinguish whether the watch is from the latest series that can record you or not. The dark side of it is that it can record almost everything in surroundings—the author of the article explicitly told about it. One can easily stalk anyone and get their information without giving them a slight hint of recordings. This is so bad. But, I bet Apple wont face any backlash, because they told you that your data is secure. A Joke!!</p>
+<p>I feel a bit pissed off that technology is getting out of our hands. I think big-corp has nothing useful to develop, so every new advancement has something to do with gathering data.  I am fine with public data, but when I am around my loved ones I behave carelessly most of the time. So  I don't want to be recorded in that environment.</p>
+<p>I guess I will start walking away from all these gadget lovers.</p>
+<h4>Updates:</h4>
+<ul>
+<li>I am glad to see a discussion emerged related to this on <a href="https://lemmy.world/post/55159251">Lemmy.world</a>.</li>
+</ul>
+<p class="post-footer"><hr>
+    <span> Do not want to see all posts? Likes writing only? You can subscribe to <a href="https://blog.rishabhps.com/feed/writing.xml/">writing feed.</a></span> <br>
+    <a href="mailto:hello@rishabhps.com?subject=Blogentry%3A%20Is%20Apple%20Watch%20a%20new%20surveillance%20tool%3F">Reply by email </a> &middot;
+    <a href="https://webmention.io/blog.rishabhps.com/webmention"> Send a webmention </a>&middot;
+    <a href="https://blog.rishabhps.com/guestbook/"> Sign my Guestbook</a>    
+    </p>]]></description>
+      <content:encoded><![CDATA[<p>I found this article from <a href="https://www.404media.co/apple-watch-siri-recap-live-rewind-privacy/">404 media</a>:</p>
+<blockquote style="margin:1rem 0;padding:0.9rem 1rem;border-left:5px solid #ffd84d;background:#fff8d6;color:#1b1b1b;font-style:italic">
+<p>The summary of the conversation appeared on my Watch and iPhone, including how he managed to get a copy of Grand Theft Auto VI for cheaper thanks to a method I’m not going to write here.</p>
+</blockquote>
+<p>Everything today is about data collection, especially to train big company's AI models. In pre-AI era, it used to be about collecting online information of users and selling it for target advertisements. Meta was already at the top of it, but last year they went one step further. They built smart glasses with camera so that users could record their surroundings and people. In return, Meta wanted to collect that data  in addition to your money (cost of glasses). But this backfired when they faced strong backlash from public.</p>
+<p>Now Apple came up with a new idea—always listening smartwatches. This is troubling because in case of  Meta's glasses those were easily spot-able. But Apple watches are already a very popular product. So its harder to distinguish whether the watch is from the latest series that can record you or not. The dark side of it is that it can record almost everything in surroundings—the author of the article explicitly told about it. One can easily stalk anyone and get their information without giving them a slight hint of recordings. This is so bad. But, I bet Apple wont face any backlash, because they told you that your data is secure. A Joke!!</p>
+<p>I feel a bit pissed off that technology is getting out of our hands. I think big-corp has nothing useful to develop, so every new advancement has something to do with gathering data.  I am fine with public data, but when I am around my loved ones I behave carelessly most of the time. So  I don't want to be recorded in that environment.</p>
+<p>I guess I will start walking away from all these gadget lovers.</p>
+<h4>Updates:</h4>
+<ul>
+<li>I am glad to see a discussion emerged related to this on <a href="https://lemmy.world/post/55159251">Lemmy.world</a>.</li>
+</ul>
+<p class="post-footer"><hr>
+    <span> Do not want to see all posts? Likes writing only? You can subscribe to <a href="https://blog.rishabhps.com/feed/writing.xml/">writing feed.</a></span> <br>
+    <a href="mailto:hello@rishabhps.com?subject=Blogentry%3A%20Is%20Apple%20Watch%20a%20new%20surveillance%20tool%3F">Reply by email </a> &middot;
+    <a href="https://webmention.io/blog.rishabhps.com/webmention"> Send a webmention </a>&middot;
+    <a href="https://blog.rishabhps.com/guestbook/"> Sign my Guestbook</a>    
+    </p>]]></content:encoded>
+      <pubDate>Wed, 02 Dec 2026 01:00:00 +0100</pubDate>
+      <dc:creator>Rishabh</dc:creator>
+      <guid>https://blog.rishabhps.com/posts/2026-12-02-is-apple-watch-a-new-surveillance-tool/</guid>
+    </item>
+    <item>
+      <title>Captain America: Brave New World (2025)</title>
+      <link>https://blog.rishabhps.com/movies/1798777094156/</link>
+      <description><![CDATA[
+        <figure class="feed-entry-cover">
+          <img src="https://blog.rishabhps.com/assets/images/movie_covers/2027-01-01-1798777093558-captain-america-brave-new-world-2025.jpg" alt="Cover image for Captain America: Brave New World (2025)" width="240">
+        </figure><p class="post-footer"><hr>
+    <span> Do not want to see all posts? Likes writing only? You can subscribe to <a href="https://blog.rishabhps.com/feed/writing.xml/">writing feed.</a></span> <br>
+    <a href="mailto:hello@rishabhps.com?subject=Blogentry%3A%20Captain%20America%3A%20Brave%20New%20World%20(2025)">Reply by email </a> &middot;
+    <a href="https://webmention.io/blog.rishabhps.com/webmention"> Send a webmention </a>&middot;
+    <a href="https://blog.rishabhps.com/guestbook/"> Sign my Guestbook</a>    
+    </p>]]></description>
+      <content:encoded><![CDATA[
+        <figure class="feed-entry-cover">
+          <img src="https://blog.rishabhps.com/assets/images/movie_covers/2027-01-01-1798777093558-captain-america-brave-new-world-2025.jpg" alt="Cover image for Captain America: Brave New World (2025)" width="240">
+        </figure><p class="post-footer"><hr>
+    <span> Do not want to see all posts? Likes writing only? You can subscribe to <a href="https://blog.rishabhps.com/feed/writing.xml/">writing feed.</a></span> <br>
+    <a href="mailto:hello@rishabhps.com?subject=Blogentry%3A%20Captain%20America%3A%20Brave%20New%20World%20(2025)">Reply by email </a> &middot;
+    <a href="https://webmention.io/blog.rishabhps.com/webmention"> Send a webmention </a>&middot;
+    <a href="https://blog.rishabhps.com/guestbook/"> Sign my Guestbook</a>    
+    </p>]]></content:encoded>
+      <pubDate>Tue, 01 Dec 2026 05:18:12 +0100</pubDate>
+      <dc:creator>Rishabh</dc:creator>
+      <guid>https://blog.rishabhps.com/movies/1798777094156/</guid>
+    </item>
+    <item>
+      <title>Loki (S01-02)</title>
+      <link>https://blog.rishabhps.com/movies/1798776511916/</link>
+      <description><![CDATA[
+        <figure class="feed-entry-cover">
+          <img src="https://blog.rishabhps.com/assets/images/movie_covers/2027-01-01-1798776511915-loki.webp" alt="Cover image for Loki (S01-02)" width="240">
+        </figure><p class="post-footer"><hr>
+    <span> Do not want to see all posts? Likes writing only? You can subscribe to <a href="https://blog.rishabhps.com/feed/writing.xml/">writing feed.</a></span> <br>
+    <a href="mailto:hello@rishabhps.com?subject=Blogentry%3A%20Loki%20(S01-02)">Reply by email </a> &middot;
+    <a href="https://webmention.io/blog.rishabhps.com/webmention"> Send a webmention </a>&middot;
+    <a href="https://blog.rishabhps.com/guestbook/"> Sign my Guestbook</a>    
+    </p>]]></description>
+      <content:encoded><![CDATA[
+        <figure class="feed-entry-cover">
+          <img src="https://blog.rishabhps.com/assets/images/movie_covers/2027-01-01-1798776511915-loki.webp" alt="Cover image for Loki (S01-02)" width="240">
+        </figure><p class="post-footer"><hr>
+    <span> Do not want to see all posts? Likes writing only? You can subscribe to <a href="https://blog.rishabhps.com/feed/writing.xml/">writing feed.</a></span> <br>
+    <a href="mailto:hello@rishabhps.com?subject=Blogentry%3A%20Loki%20(S01-02)">Reply by email </a> &middot;
+    <a href="https://webmention.io/blog.rishabhps.com/webmention"> Send a webmention </a>&middot;
+    <a href="https://blog.rishabhps.com/guestbook/"> Sign my Guestbook</a>    
+    </p>]]></content:encoded>
+      <pubDate>Mon, 30 Nov 2026 05:08:31 +0100</pubDate>
+      <dc:creator>Rishabh</dc:creator>
+      <guid>https://blog.rishabhps.com/movies/1798776511916/</guid>
+    </item>
+    <item>
+      <title>Avengers: Infinity War (2018)</title>
+      <link>https://blog.rishabhps.com/movies/1798777188303/</link>
+      <description><![CDATA[
+        <figure class="feed-entry-cover">
+          <img src="https://blog.rishabhps.com/assets/images/movie_covers/2027-01-01-1798777187836-avengers-infinity-war.jpg" alt="Cover image for Avengers: Infinity War (2018)" width="240">
+        </figure><p class="post-footer"><hr>
+    <span> Do not want to see all posts? Likes writing only? You can subscribe to <a href="https://blog.rishabhps.com/feed/writing.xml/">writing feed.</a></span> <br>
+    <a href="mailto:hello@rishabhps.com?subject=Blogentry%3A%20Avengers%3A%20Infinity%20War%20(2018)">Reply by email </a> &middot;
+    <a href="https://webmention.io/blog.rishabhps.com/webmention"> Send a webmention </a>&middot;
+    <a href="https://blog.rishabhps.com/guestbook/"> Sign my Guestbook</a>    
+    </p>]]></description>
+      <content:encoded><![CDATA[
+        <figure class="feed-entry-cover">
+          <img src="https://blog.rishabhps.com/assets/images/movie_covers/2027-01-01-1798777187836-avengers-infinity-war.jpg" alt="Cover image for Avengers: Infinity War (2018)" width="240">
+        </figure><p class="post-footer"><hr>
+    <span> Do not want to see all posts? Likes writing only? You can subscribe to <a href="https://blog.rishabhps.com/feed/writing.xml/">writing feed.</a></span> <br>
+    <a href="mailto:hello@rishabhps.com?subject=Blogentry%3A%20Avengers%3A%20Infinity%20War%20(2018)">Reply by email </a> &middot;
+    <a href="https://webmention.io/blog.rishabhps.com/webmention"> Send a webmention </a>&middot;
+    <a href="https://blog.rishabhps.com/guestbook/"> Sign my Guestbook</a>    
+    </p>]]></content:encoded>
+      <pubDate>Sat, 28 Nov 2026 05:19:47 +0100</pubDate>
+      <dc:creator>Rishabh</dc:creator>
+      <guid>https://blog.rishabhps.com/movies/1798777188303/</guid>
+    </item>
+    <item>
+      <title>The AI Doc: Or How I Became an Apocaloptimist (2026)</title>
+      <link>https://blog.rishabhps.com/movies/1795727056719/</link>
+      <description><![CDATA[
+        <figure class="feed-entry-cover">
+          <img src="https://blog.rishabhps.com/assets/images/movie_covers/2026-11-26-1795727056297-the-ai-doc-or-how-i-became-an-apocaloptimist.jpg" alt="Cover image for The AI Doc: Or How I Became an Apocaloptimist (2026)" width="240">
+        </figure><p>Entertaining, informative, and pedagogical for both optimist and pessimist people. AI is not going anywhere but for sure our future is uncertain, which makes it scary.  Tech-bros are scared as well but, similar to nuclear race, they are racing against other countries. Will history repeat itself or this time we are doomed? You should check it out. <strong>4 stars</strong>.</p>
+<p class="post-footer"><hr>
+    <span> Do not want to see all posts? Likes writing only? You can subscribe to <a href="https://blog.rishabhps.com/feed/writing.xml/">writing feed.</a></span> <br>
+    <a href="mailto:hello@rishabhps.com?subject=Blogentry%3A%20The%20AI%20Doc%3A%20Or%20How%20I%20Became%20an%20Apocaloptimist%20(2026)">Reply by email </a> &middot;
+    <a href="https://webmention.io/blog.rishabhps.com/webmention"> Send a webmention </a>&middot;
+    <a href="https://blog.rishabhps.com/guestbook/"> Sign my Guestbook</a>    
+    </p>]]></description>
+      <content:encoded><![CDATA[
+        <figure class="feed-entry-cover">
+          <img src="https://blog.rishabhps.com/assets/images/movie_covers/2026-11-26-1795727056297-the-ai-doc-or-how-i-became-an-apocaloptimist.jpg" alt="Cover image for The AI Doc: Or How I Became an Apocaloptimist (2026)" width="240">
+        </figure><p>Entertaining, informative, and pedagogical for both optimist and pessimist people. AI is not going anywhere but for sure our future is uncertain, which makes it scary.  Tech-bros are scared as well but, similar to nuclear race, they are racing against other countries. Will history repeat itself or this time we are doomed? You should check it out. <strong>4 stars</strong>.</p>
+<p class="post-footer"><hr>
+    <span> Do not want to see all posts? Likes writing only? You can subscribe to <a href="https://blog.rishabhps.com/feed/writing.xml/">writing feed.</a></span> <br>
+    <a href="mailto:hello@rishabhps.com?subject=Blogentry%3A%20The%20AI%20Doc%3A%20Or%20How%20I%20Became%20an%20Apocaloptimist%20(2026)">Reply by email </a> &middot;
+    <a href="https://webmention.io/blog.rishabhps.com/webmention"> Send a webmention </a>&middot;
+    <a href="https://blog.rishabhps.com/guestbook/"> Sign my Guestbook</a>    
+    </p>]]></content:encoded>
+      <pubDate>Thu, 26 Nov 2026 01:00:00 +0100</pubDate>
+      <dc:creator>Rishabh</dc:creator>
+      <guid>https://blog.rishabhps.com/movies/1795727056719/</guid>
+    </item>
+  </channel>
+</rss>

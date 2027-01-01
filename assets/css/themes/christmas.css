@@ -1,0 +1,110 @@
+/* Christmas theme: snowfall plus a thin string of lights with little trees along the top. */
+
+/* snow.css */
+
+/* Default (night) */
+:root {
+  --snow-core: rgb(247, 231, 231);
+  --snow-inner: rgba(247, 231, 231,0.8);
+  --snow-mid: rgba(247, 231, 231,0.4);
+  --snow-outer: rgba(247, 231, 231,0.2);
+  --snow-opacity: 1;
+}
+
+
+.snow-particle {
+  width: 20px;
+  height: 20px;
+  border-radius: 100%;
+  opacity: var(--snow-opacity);
+  background: radial-gradient(circle, 
+              var(--snow-core) 1px,
+              var(--snow-inner) 1px,
+              var(--snow-mid) 4px,
+              var(--snow-outer) 10px);
+  position: absolute;
+  top: -20px;
+  left: var(--x);
+  animation: fall 8s linear infinite; /* 60 seconds */
+  animation-delay: var(--delay, 0s);
+}
+
+
+@keyframes fall {
+  0% { transform: translateY(0) translateX(0); }
+  100% { transform: translateY(110vh) translateX(var(--drift, 50px)); }
+}
+
+/* A thin string of lights tiled along the top edge. The three layers are the
+   same string with the bulb colours swapped round; fading the upper two in and
+   out in turn makes the lights change softly. Only opacity and transform are
+   animated, so it's cheap to draw. */
+.xmas-string {
+  --swag: 300px; /* width of one dip of the string */
+  --tree: 38px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  width: 100%;
+  height: 64px;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.xmas-lights {
+  position: absolute;
+  inset: 0;
+  background: url("../../images/themes/christmas/lights-1.webp") repeat-x 0 2px / var(--swag) auto;
+}
+
+.xmas-lights--2 {
+  background-image: url("../../images/themes/christmas/lights-2.webp");
+  opacity: 0;
+  animation: xmas-twinkle 9s ease-in-out infinite;
+}
+
+.xmas-lights--3 {
+  background-image: url("../../images/themes/christmas/lights-3.webp");
+  opacity: 0;
+  animation: xmas-twinkle 9s ease-in-out 3s infinite;
+}
+
+/* Each set: fade in, hold, fade out, then rest while the others show. */
+@keyframes xmas-twinkle {
+  0% { opacity: 0; }
+  13% { opacity: 1; }
+  33% { opacity: 1; }
+  46%, 100% { opacity: 0; }
+}
+
+/* One tree hangs by its ring where two dips of the string meet. */
+.xmas-tree {
+  position: absolute;
+  top: 1px;
+  left: calc(var(--n) * var(--swag) - var(--tree) / 2);
+  width: var(--tree);
+  height: calc(var(--tree) * 1.25);
+  background: url("../../images/themes/christmas/tree.webp") center top / contain no-repeat;
+  transform-origin: 50% 0;
+  animation: xmas-sway 5s ease-in-out calc(var(--n) * -1.3s) infinite alternate;
+}
+
+@keyframes xmas-sway {
+  from { transform: rotate(-5deg); }
+  to { transform: rotate(5deg); }
+}
+
+@media (max-width: 700px) {
+  .xmas-string {
+    --swag: 210px;
+    --tree: 30px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .xmas-lights,
+  .xmas-tree {
+    animation: none;
+  }
+}
